@@ -1,0 +1,12 @@
+{
+  "database-skills": {
+    "repository": "https://github.com/planetscale/database-skills",
+    "ref": "main",
+    "sha": "f6ed002d03084cb39c01d1d58904d47a36f5322a"
+  },
+  "planetscale-skills": {
+    "repository": "https://github.com/planetscale/skills",
+    "ref": "main",
+    "sha": "999045cfbad79222f38a99599eb96bc736feabee"
+  }
+}
